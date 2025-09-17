@@ -8,6 +8,11 @@ class MainController extends Controller
 {
     public function contact()
     {
-        return 'hi';
+        return 'Logo será atendido(a)';
+    }
+
+    public function afterHours()
+    {
+        return 'Por favor volte depois';
     }
 }
